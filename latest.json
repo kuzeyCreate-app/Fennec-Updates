@@ -1,9 +1,9 @@
 {
- "version": "1.0.0",
- "zip": "Fennec-1.0.0.zip",
- "size": 274411,
- "sha256": "479d1e449f3707120e2fe22ca78072e9f7d3005b1fd598c151f0827b77fe88a7",
- "notes": "First version that updates itself, with a live thinking line that shows what Fennec is doing.",
+ "version": "1.0.1",
+ "zip": "Fennec-1.0.1.zip",
+ "size": 284573,
+ "sha256": "9944a8bd1cc63622cca5fba3360f00fa3237fb96194843b1a6888455a8c40571",
+ "notes": "A new, simpler app icon.",
  "date": "2026-12-14",
- "sig": "kn3A7RNXgq399yI8-GgvsgHuiH4nxqitInBl2Ol_OBBsH7Zys7wK9mo4dkCxkuALxQh4uE_wXbZ4DOsP0rlcCA"
+ "sig": "IpEQCs2V-eYV83WxYpJaGXvQa3Xsfi-cfDwZ38rpdoj6aUR7pHdHrtJ-0kCe9Q8E5paoWxP5AeTPG-tDNJCNBw"
 }
