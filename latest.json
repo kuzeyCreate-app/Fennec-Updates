@@ -1,9 +1,9 @@
 {
- "version": "1.0.2",
- "zip": "Fennec-1.0.2.zip",
- "size": 284774,
- "sha256": "111be315de066ee9c1b8e9436772a0917d629736195dba1ed71a4c1e3e370e14",
- "notes": "The READ ME now explains where to find Install Fennec and how to open Fennec.",
+ "version": "1.0.3",
+ "zip": "Fennec-1.0.3.zip",
+ "size": 286772,
+ "sha256": "2acf6e32bed68846e945b3afe23a24350cee478564c87cd8c1f5965b2b2e58dc",
+ "notes": "Installs on computers with Smart App Control: double-click install.",
  "date": "2026-12-14",
- "sig": "b77QRgJzJzQgfqy5pCf5Usi7FTJC8DgcFF9a0AnjIspJ9-c5buJaj0OQZZhFhkipm6Q2z45bV2g-9ZIWz0TZCA"
+ "sig": "cM3t-sYVUQE6pV8mm4Xs9LlEoUpA_BWIMLqxLDjKW6dXHPCJlhhJkPKUkPEtI1jsVxhnKjTP0BIaUuHwT9nQDA"
 }
