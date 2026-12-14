@@ -1,9 +1,9 @@
 {
- "version": "1.0.1",
- "zip": "Fennec-1.0.1.zip",
- "size": 284573,
- "sha256": "9944a8bd1cc63622cca5fba3360f00fa3237fb96194843b1a6888455a8c40571",
- "notes": "A new, simpler app icon.",
+ "version": "1.0.2",
+ "zip": "Fennec-1.0.2.zip",
+ "size": 284774,
+ "sha256": "111be315de066ee9c1b8e9436772a0917d629736195dba1ed71a4c1e3e370e14",
+ "notes": "The READ ME now explains where to find Install Fennec and how to open Fennec.",
  "date": "2026-12-14",
- "sig": "IpEQCs2V-eYV83WxYpJaGXvQa3Xsfi-cfDwZ38rpdoj6aUR7pHdHrtJ-0kCe9Q8E5paoWxP5AeTPG-tDNJCNBw"
+ "sig": "b77QRgJzJzQgfqy5pCf5Usi7FTJC8DgcFF9a0AnjIspJ9-c5buJaj0OQZZhFhkipm6Q2z45bV2g-9ZIWz0TZCA"
 }
