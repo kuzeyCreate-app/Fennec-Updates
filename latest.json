@@ -1,9 +1,9 @@
 {
- "version": "1.0.3",
- "zip": "Fennec-1.0.3.zip",
- "size": 286772,
- "sha256": "2acf6e32bed68846e945b3afe23a24350cee478564c87cd8c1f5965b2b2e58dc",
- "notes": "Installs on computers with Smart App Control: double-click install.",
- "date": "2026-12-14",
- "sig": "cM3t-sYVUQE6pV8mm4Xs9LlEoUpA_BWIMLqxLDjKW6dXHPCJlhhJkPKUkPEtI1jsVxhnKjTP0BIaUuHwT9nQDA"
+ "version": "1.0.8",
+ "zip": "Fennec-1.0.8.zip",
+ "size": 305750,
+ "sha256": "abcef2df30ae27903b90324ddc2f43431d466e55e197ea131eae12d9f74d9a99",
+ "notes": "Every button works, agents can team up and run routines, and the island hides while you play.",
+ "date": "2026-12-29",
+ "sig": "283J8yRusbLXQGyGEm21F5-rAbzB0TCYFKMZp7-9N7dOgQC8CrR5DiBVCzESU1bn0f0wPSCsMIvx8gHb7j0hAw"
 }
